@@ -1,0 +1,36 @@
+{
+  "slots": {
+    "S1": {
+      "status": "free",
+      "updated_at": null
+    },
+    "S2": {
+      "status": "free",
+      "updated_at": null
+    },
+    "S3": {
+      "status": "free",
+      "updated_at": "2026-06-22T16:06:36.830277+00:00"
+    },
+    "S4": {
+      "status": "free",
+      "updated_at": null
+    },
+    "S5": {
+      "status": "free",
+      "updated_at": null
+    },
+    "S6": {
+      "status": "free",
+      "updated_at": null
+    }
+  },
+  "totals": {
+    "entries": 1,
+    "exits": 1
+  },
+  "gate": {
+    "status": "closed",
+    "updated_at": "2026-06-22T16:06:38.361213+00:00"
+  }
+}
